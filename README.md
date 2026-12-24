@@ -1,5 +1,8 @@
 # DriftCheck
 
+![driftcheck local demo](docs/demo.gif)
+
+
 [![CI](https://github.com/veerreaper/driftcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/veerreaper/driftcheck/actions/workflows/ci.yml)
 
 Check configuration and README examples against source code before a change ships.
