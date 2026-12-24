@@ -1,0 +1,9 @@
+node_modules/
+.env*
+*.log
+*.sqlite*
+*.tgz
+coverage/
+
+!fixtures/broken/.env.example
+.driftcheck-cache.json

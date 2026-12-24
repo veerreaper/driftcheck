@@ -1,0 +1,4 @@
+services:
+  test:
+    environment:
+      API_PORT: 9000

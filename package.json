@@ -1,0 +1,28 @@
+{
+  "name": "@veerreaper/driftcheck",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node server.js fixtures/broken",
+    "test": "node --test",
+    "lint": "prettier --check .",
+    "check": "tsc --noEmit --allowJs --checkJs --target esnext --module nodenext --skipLibCheck server.js",
+    "build": "npm pack --dry-run"
+  },
+  "dependencies": {
+    "yaml": "2.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/ws": "8.18.1",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3"
+  },
+  "bin": {
+    "driftcheck": "server.js"
+  }
+}
